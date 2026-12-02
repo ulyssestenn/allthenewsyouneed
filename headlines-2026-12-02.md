@@ -1,0 +1,47 @@
+## WSJ
+
+1. [Warren Buffett, the 'Oracle of Omaha,' Dies at 96](https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d)
+2. [Five Takeaways From Jensen Huang's Marathon Interview With Lawmakers](https://www.wsj.com/politics/policy/five-takeaways-from-jensen-huangs-marathon-interview-with-lawmakers-b315b4b4)
+3. [House Passes Sweeping Permitting Overhaul in Final Weeks of GOP Control](https://www.wsj.com/politics/policy/house-passes-sweeping-permitting-overhaul-in-final-weeks-of-gop-control-76e4278c)
+4. [Ford's Closure of Nearly Century-Old Plant Shows Global Industry's Turmoil](https://www.wsj.com/business/autos/fords-closure-of-nearly-century-old-plant-shows-global-industrys-turmoil-f2f7f6cf)
+5. [Russian Experts Are Helping Iran With ICBM Technologies](https://www.wsj.com/world/russian-experts-are-helping-iran-with-icbm-technologies-f2e4df66)
+
+## NYT
+
+1. [Israel's Eisenkot Poised to Form New Government Without Netanyahu](https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html)
+2. [Supreme Court to Consider Constitutionality of Bans on AR-15-Style Rifles](https://www.nytimes.com/2026/12/02/us/politics/supreme-court-semiautomatic-rifles.html)
+3. [Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96](https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html)
+4. [OpenAI's Nonprofit Becomes Largest U.S. Charity, With $167 Billion](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html)
+5. [Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears Rose](https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html)
+
+## NBC
+
+1. [Warren Buffett, legendary investor who championed giving away wealth, dies at 96](https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676)
+2. [Supreme Court hears major gun cases challenging bans on AR-15s](https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289)
+3. [House passes major bill to make it easier to build energy projects, sending it to Trump](https://www.nbcnews.com/politics/congress/house-passes-major-energy-projects-infrastructure-permitting-reform-rcna612247)
+4. [Fans strike out after MLB officially announces lockout](https://www.today.com/video/fans-strike-out-after-mlb-officially-announces-lockout-274489413757)
+5. [Newborn dies of congenital measles for first time in the U.S. as cases surge in Wisconsin](https://www.nbcnews.com/health/health-news/wisconsin-congenital-measles-baby-death-pregnant-mother-rcna612255)
+
+## AP
+
+1. [Warren Buffett, Berkshire Hathaway's 'Oracle of Omaha' and billionaire philanthropist, dies at 96](https://apnews.com/article/warren-buffett-dies-philanthropy-berkshire-hathaway-omaha-eb3d24dc3a4446eb853d72a21edd84e0)
+2. [Russian missile incident in Poland poses a new challenge to NATO as allies mull how to respond](https://apnews.com/article/nato-poland-missiles-russia-ukraine-war-shootdown-b751ea532fdf05ecf05c091c37fc63a3)
+3. [Nvidia's Jensen Huang wraps marathon 12-hour interview, but leaves lawmakers frustrated](https://apnews.com/article/nvidia-jensen-huang-alice-huang-trump-congress-2bce623a6511e031b82aa4da7e511f7e)
+4. [Israeli opposition leader on the verge of forming new government without Netanyahu](https://apnews.com/article/israel-netanyahu-election-eisenkot-knesset-c4089e0adcd2e751120e7f21deadbf83)
+5. [Supreme Court weighs assault weapons bans in a major Second Amendment showdown](https://apnews.com/article/supreme-court-assault-weapons-bans-trump-administration-7371d9a97111adb88f681d051bdff427)
+
+## Note
+
+**Selection window:** Original publication between 2026-12-01 14:40 UTC and 2026-12-02 14:40 UTC.
+
+**Access and verification:** All WSJ (Dow Jones), NYT, and NBC RSS feeds listed in the sourcing instructions were reachable directly, and all items carried parseable original-publication timestamps. AP has no general RSS feed; AP candidates were sourced via the Google News `site:apnews.com when:1d` search feed, which returned 100 items, almost all within the 24-hour window. Each selected AP story's canonical `apnews.com` URL was resolved from Google's redirect wrapper using a headless-browser fetch, since a direct HTTP fetch of the wrapped link returns only the wrapper's own `news.google.com` URL (the redirect requires client-side JavaScript); the resolved slugs correspond precisely to each selected headline's subject (e.g., `warren-buffett-dies-philanthropy-berkshire-hathaway-omaha`, `nato-poland-missiles-russia-ukraine-war-shootdown`, `supreme-court-assault-weapons-bans-trump-administration`). A direct fetch of apnews.com (attempted via its search page as an alternate verification route) returned a Cloudflare bot-challenge interstitial rather than the live page, consistent with prior digests, so AP headline text is rendered from the Google News feed's listing title (with the trailing "- AP News" suffix removed) rather than a scrape of the live page. One WSJ selection (the permitting-overhaul bill) was sourced from WSJ's "social" teaser feed, which renders headlines as short sentence-case paraphrases; that headline was reconstructed in WSJ's standard title case from the teaser text and URL slug, consistent with how prior digests in this repository have handled the same feed. A large share of the Google News AP pool consisted of sports-score hub pages, topic tags, and single-word category stubs; these were discarded during candidate collection as not being discrete articles.
+
+**Principal selection rationale:** The cycle's dominant story was the death of Warren Buffett at 96 — a genuine end-of-an-era moment for global markets and philanthropy — independently selected as each outlet's own top or near-top pick, each from Buffett's own outlet-appropriate framing (WSJ on his investing legacy, NYT and AP on his life as Berkshire's chairman, NBC on his giving-away-wealth legacy). Running close behind was Nvidia CEO Jensen Huang's marathon closed-door congressional testimony over chip-export compliance and his relationship with a woman now described as a suspected Chinese intelligence asset — a national-security and AI-policy story independently selected by WSJ and AP, and covered from a distinct investigative angle by NYT ("Nvidia Ignored Warning Signs"). Beyond those two, the cycle produced a genuinely global, cross-category spread: a major Second Amendment case reaching the Supreme Court with multi-year constitutional consequences (NYT, NBC, AP), a historic industrial retrenchment (Ford ending nearly a century of German vehicle production, WSJ), a significant Israeli political realignment that would end Benjamin Netanyahu's premiership (NYT, AP), a sweeping U.S. energy-permitting overhaul with lasting infrastructure consequences (WSJ, NBC), a weapons-proliferation disclosure (Russian ICBM assistance to Iran, WSJ), a NATO-alliance security scare (a Russian missile incident in Poland, AP), a structural shift in AI philanthropy (OpenAI's nonprofit becoming the largest U.S. charity, NYT), a major sports-labor dispute threatening an entire season (the MLB lockout, NBC), and a public-health warning sign (the first U.S. newborn death from congenital measles amid a Wisconsin outbreak, NBC). Deprioritized throughout: Michael Caine's death and the extensive obituary/tribute coverage it generated across all four outlets, Gotham Awards and red-carpet coverage, holiday shopping and travel-deal roundups, celebrity health items, and routine crime-of-the-day stories.
+
+**Strongest excluded candidates:**
+- **WSJ:** "Trump Says Turkey Giving Up Russian Missile System to Get F-35" — a genuine NATO defense-alignment story, narrowly excluded because it remains a provisional, not-yet-finalized deal, and WSJ's own five picks already cover the day's strongest security and industrial-realignment ground.
+- **NYT:** "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says" — a serious international-law finding, excluded because Eisenkot's expected ouster of Netanyahu already represents the day's dominant Mideast political story; "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets" was also considered but judged narrower in reach than the selected five.
+- **NBC:** "Ohio county finds hundreds of missing ballots that appear to change an election result" — a genuine election-integrity story, excluded because it concerns a single state-house seat rather than a nationally consequential institution, unlike the five selected stories.
+- **AP:** "Pentagon says China recently tested a space weapon" — a major strategic-defense disclosure, narrowly excluded because the Poland/NATO missile scare and the Nvidia hearing already cover the day's national-security ground with more immediate, unfolding consequences.
+
+**Redundancy check:** No single outlet's final five contains three or more selections concerning the same underlying development. Warren Buffett's death appears once in each of WSJ's, NYT's, NBC's, and AP's lists — a single story independently selected across all four outlets, not a redundant selection within any one outlet's list. Likewise, the Jensen Huang/Nvidia hearing (WSJ, NYT, AP) and the Supreme Court assault-weapons case (NYT, NBC, AP) each appear in multiple outlets' lists but never more than once within any single outlet's own five.
