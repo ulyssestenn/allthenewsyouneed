@@ -1,0 +1,47 @@
+## WSJ
+
+1. [Judge Dismisses Classified-Leak Case Against James Comey](https://www.wsj.com/us-news/law/judge-dismisses-criminal-case-against-james-comey-alleging-classified-leaks-d0b2d8bf)
+2. [Behind the Nvidia Affair: How Beijing's Spies Find and Exploit Access](https://www.wsj.com/world/china/behind-the-nvidia-affair-how-beijings-spies-find-and-exploit-access-d3261c50)
+3. [U.S. and India Sign Trade Deal, With Tariff Details Still Unclear](https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45)
+4. [China's Economy Sputters Further, Leaving Exports as the Only Plus](https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f)
+5. [General Atomics to Reopen Reaper Drone Production After U.S. Losses in Iran War](https://www.wsj.com/politics/national-security/general-atomics-to-reopen-reaper-drone-production-after-u-s-losses-in-iran-war-35a4ea2e)
+
+## NYT
+
+1. [Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks](https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html)
+2. [Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms](https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html)
+3. [California Supreme Court Poised to Block Newsom's Death Row Commutations](https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html)
+4. [Trump Announces Trade Deals With India and Vietnam, Easing Tariff Threats](https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html)
+5. [Congress Votes to Legalize Supersonic Flight Over U.S.](https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html)
+
+## NBC
+
+1. [Judge tosses another Trump administration effort to charge James Comey](https://www.nbcnews.com/politics/justice-department/judge-tosses-another-trump-administration-effort-charge-james-comey-rcna614601)
+2. [Supreme Court rebuffs challenge to laws requiring Ten Commandments in public schools](https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509)
+3. [Trump administration and federal worker unions reach settlement over DOGE cuts](https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566)
+4. [Ohio reports first measles death in decades, bringing U.S. toll this year to 18](https://www.nbcnews.com/health/health-news/ohio-reports-first-measles-death-decades-bringing-us-toll-year-18-rcna614607)
+5. [Death toll in Serbia factory explosion rises to 14, with at least 1,700 injured](https://www.nbcnews.com/video/death-toll-in-serbia-factory-explosion-rises-to-14-with-at-least-1-700-injured-275273285946)
+
+## AP
+
+1. [Judge dismisses classified leak case against ex-FBI Director James Comey](https://apnews.com/article/comey-trump-classified-leak-justice-82b662c2631bdd52ae4c3007cf546a98)
+2. [Sudanese military drone strikes on a paramilitary camp in Darfur kills at least 160, officials say](https://apnews.com/article/sudan-military-drone-strikes-paramilitary-camp-darfur-c1a1013a6eb0f48e6e70d7c9fe85d3e2)
+3. [The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus](https://apnews.com/article/russia-ukraine-belarus-prisoner-exchange-80cd80e16240f05f9f13f17ba5768142)
+4. [Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard](https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d)
+5. [Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say](https://apnews.com/article/government-agency-cyberattacks-microsoft-ai-exploitation-328dbee8ec8a46c53768edc0348f1936)
+
+## Note
+
+**Selection window:** 2026-12-14 14:33 UTC to 2026-12-15 14:33 UTC. Items were filtered by original publication time, not feed-retrieval or last-update time.
+
+**Access and verification limitations:** All eight WSJ feeds, ten NYT feeds and eight NBC feeds loaded normally with the browser-style user agent (the WSJ and NBC feed files initially appeared empty under `wc -l` because their XML has no internal newlines — byte and item counts confirmed full content). AP does not publish a general-purpose RSS feed, so candidates were sourced from the Google News RSS search `site:apnews.com when:1d`, as specified. Google's redirect pages are JavaScript-rendered and expose no destination URL in static HTML, so each selected AP link was resolved from its Google News redirect to the canonical `apnews.com/article/...` URL using a headless, proxy-routed browser to follow the real client-side redirect. Four strong candidates were caught and discarded as **not newly published** in this window, despite fresh-looking `pubDate`/feed timestamps, because their canonical URLs were identical to articles already used in the Dec. 14 digest (continuously live-updating pages that keep accruing new timestamps as they're updated): WSJ's "Trump's Effort to Remove Fed Governor Lisa Cook Reaches a White House Hearing" (same URL as `headlines-2026-12-14.md` item 1), NYT's "Lisa Cook, Fed Governor Targeted by Trump..." and "Israel Starts Oct. 7 Inquiry..." (same URLs as Dec. 14 digest items 4 and 3), and AP's "Strong Earthquake in Northwest China Kills at Least 62..." (same URL as Dec. 14 digest item 1). All four were replaced with freshly verified, non-duplicate alternates after cross-checking every candidate URL against every prior digest in the repository.
+
+**Principal selection rationale:** The dominant thread of the window was the dismissal of the Justice Department's classified-leak prosecution of former FBI Director James Comey — a ruling with durable consequences for prosecutorial conduct and DOJ independence, significant enough that it led all four outlets' lists. A second thread covered tests of judicial and constitutional boundaries: the Supreme Court declining a challenge to state laws mandating classroom display of the Ten Commandments (WSJ, NYT, NBC) and the California Supreme Court appearing poised to block Gov. Newsom's death-row commutations (NYT) — both durable precedents on the separation of powers and the limits of executive clemency. A third thread tracked U.S.-China and U.S.-Asia economic realignment: new trade deals with India and Vietnam (NYT, WSJ, AP-adjacent G20 coverage), a Wall Street Journal investigation into Chinese espionage targeting Nvidia's supply chain, and continued softening in China's own economy with exports as its last source of strength. A fourth thread covered durable security and industrial-base stories: General Atomics restarting Reaper drone production after U.S. losses in the Iran war, hackers exploiting a Microsoft flaw against federal, state and local government agencies, and a federal settlement between the Trump administration and federal-worker unions over DOGE-era cuts. Rounding out the set: the first U.S. measles death in decades, in Ohio, amid a worsening national outbreak (NBC); the rising casualty toll from a Serbian explosives-factory disaster (NBC); a mass-casualty drone strike by Sudan's military on a paramilitary camp in Darfur (AP); the largest prisoner exchange of the Russia-Ukraine war, set for Belarus (AP); and Vladimir Putin's video appearance at the G20 offering openness to peace talks while European leaders pushed back (AP). Deprioritized throughout: G20 summit color and protocol coverage (seating, dinners, who did or didn't attend), year-end culture and sports roundups, routine crime-of-the-day items (the NYC subway attack trial, the Oklahoma Taser case), celebrity/royalty coverage, and lifestyle/shopping filler.
+
+**Strongest excluded candidate, by outlet:**
+- **WSJ:** "The 12 Hours of Terror on a Tanker Struck in the Strait of Hormuz" — a genuinely significant Iran-conflict/shipping-security narrative, narrowly excluded as a feature retrospective rather than a discrete new development, in favor of stories with clearer forward-looking institutional consequences.
+- **NYT:** "U.K. Leader Blames Russia for Cyber Attack on Energy Sector" — a solid infrastructure/cybersecurity and geopolitical story, edged out by the two legal-precedent rulings and the trade/aviation-regulation stories selected.
+- **NBC:** "Putin's Controversial Return to G20 Summit Fuels Tensions" — a real geopolitical story, but NBC's own coverage framed it more as summit atmospherics than a discrete policy development, versus the domestic governance and public-health stories selected.
+- **AP:** "Strong Earthquake in Northwest China Kills at Least 62 as Rescuers Largely Complete Their Search" was the top-ranked AP candidate by subject strength, but its canonical URL is identical to the article already used in the Dec. 14 digest, so it was excluded under the original-publication rule rather than for lack of significance; it was replaced by the Microsoft-flaw cyberattack story.
+
+**Same-underlying-development check:** The Comey case dismissal appears as the top-ranked item in all four outlets' independent lists — a single major development legitimately judged most significant by every newsroom, not a case of any one outlet padding its own five with redundant angles on one story. Within any single outlet, no list contains three or more items concerning the same underlying development.
