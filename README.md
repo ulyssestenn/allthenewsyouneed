@@ -1,6 +1,6 @@
 # All the News You Need
 
-[Go to Today's Headlines.](headlines-2026-12-17.md) 
+[Go to Today's Headlines.](headlines-2026-12-18.md) 
 
 [Website.](https://allthenewsyouneed.org/)
 
