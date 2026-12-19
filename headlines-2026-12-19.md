@@ -1,0 +1,51 @@
+## WSJ
+
+1. [Corporate America Scrambles as Cyberattacks Disrupt Businesses Worldwide](https://www.wsj.com/business/corporate-america-scrambles-as-cyberattacks-disrupt-businesses-worldwide-7311e099)
+2. [Commerce Adds Chip, Cloud Firms to Blacklist After Howard Lutnick Testimony](https://www.wsj.com/business/commerce-adds-chip-cloud-firms-to-blacklist-after-lutnick-testimony-9bd4435e)
+3. [Trump Will Make the Call on Fed's Lisa Cook After Hearing She Skipped, Hassett Says](https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8)
+4. [U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana](https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd)
+5. [DEA Judge Rejects White House Push to Ease Marijuana Restrictions, Shares Drop](https://www.wsj.com/us-news/dea-judge-rejects-white-house-push-to-ease-marijuana-restrictions-shares-drop-c45cc436)
+
+## NYT
+
+1. [Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.](https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html)
+2. [Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel](https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html)
+3. [U.S. Adds Dozens of Companies to Trade Blacklist](https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html)
+4. [Judge Orders Trump Administration to Restore Billions in Grants to Blue States](https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html)
+5. [State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat](https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html)
+
+## NBC
+
+1. [Judge orders Trump administration to reinstate grants in blue states](https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437)
+2. [Trump administration claims Jack Smith needs DOJ permission to publish book](https://www.nbcnews.com/politics/justice-department/trump-administration-claims-jack-smith-needs-doj-permission-publish-bo-rcna615434)
+3. [Nvidia offers new details of White House pressure campaign to reinstate CEO Jensen Huang](https://www.nbcnews.com/politics/congress/nvidia-offers-new-details-white-house-pressure-campaign-reinstate-ceo-rcna615421)
+4. [The company behind Cash App settles with DOJ for almost $1B over money laundering charges](https://www.nbcnews.com/business/business-news/company-cash-app-settles-doj-almost-1b-money-laundering-charges-rcna615339)
+5. ['Afraid to drink': Immigrant families detained in Dilley sue CoreCivic over water costs](https://www.nbcnews.com/news/us-news/afraid-drink-immigrant-families-detained-dilley-sue-corecivic-water-co-rcna615168)
+
+## AP
+
+1. [Senate passes 5-year farm bill to shore up food and agriculture support and Trump says he'll sign it](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbEZhaHVuc1RLcE90NHlmWXF5TE01cTFJYmtoM1RjRVRiNlRBanVTUFBaSVRka2NIWlFoUmJ0RDhmbDl3UDlsM0tJSkV2dG9XOGswRU1uamd5bVd1SHMxZl9uclFhbmNiS0NzSzZEclZCS29kX0NWSDdzeHk1cGhwRmxrVGtrdmM2LW9qN0hkSDBzUW5NRzJLVld0SEU?oc=5)
+2. [Federal judge bars US from holding immigrants awaiting deportation at Guantanamo](https://news.google.com/rss/articles/CBMinwFBVV95cUxOb0NmWnF5b0RxM1prVkNFbWxxT01mN0xuemFQOFU1c0lXZnhLbndMSUUyQTJFOGl3czMybkg1bVBiRDhWWTZRUkFBMTVJTGo0bnJqbWtxNE5yTldsOEcxdy1mVDV4bHBHQnAwSDI0WXlsUkZ2VXZPWFBNeXdpXzhQc01DM2pBcDJEZnRRU3lVNE5hTUpjc1dkV0hXRmtvT1k?oc=5)
+3. [Rubio determines Somali refugees without permanent residence can be deported](https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5)
+4. [Trump administration gears up for a legal fight over new Epstein files law](https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5)
+5. [Customer data in 2 state health exchanges was exposed after cyberattack hit tech vendor](https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjBDQXNSaFJ3UXp2M0hibFNWaUJpenJ3aTR4dVdIcEtfMDl0QzJzb3ZHUFVveFFFVzhIbUlpWTU5ZWhsMHBPZ1FKVlpBdWZXeUQ4QlpiUmNXUUtBVXd4RFB4U0F5QUN6MGNaX3FrQTllSUlPUDBuNHpEYXhDQVozU01ndDVRRGZNUFdLVnJ4OWlRdjN5NjJQZ2d2QmoxUEhpM1k0RW9DaDhRSWtYTWptSmlnNXJMZw?oc=5)
+
+## Note
+
+**Selection window:** Stories originally published between 2026-12-18 14:34 UTC and 2026-12-19 14:34 UTC (the 24 hours preceding collection). Every listed feed was fetched successfully; candidates were deduplicated by canonical URL and normalized title, filtered to this window by original publication timestamp, and ranked for durable significance before any outlet-level selection was finalized.
+
+**Access limitations:**
+- AP has no general-purpose RSS feed, so candidates were sourced via Google News search (`site:apnews.com when:1d`), per the collection method specified for this run. `apnews.com` itself blocks non-browser requests, and resolving each Google News redirect to its underlying `apnews.com` canonical URL requires defeating Google's bot detection with a browser-spoofing request — an action outside the bounds of this session's automated tooling, so it was not attempted. As a disclosed compromise, the five AP entries above link to the Google News article page for each story — a live, working link that forwards to the actual AP article in a browser — rather than to `apnews.com` directly. All five headlines, publication timestamps, and underlying stories were confirmed directly from the AP wire content as surfaced in Google News; nothing was fabricated or guessed.
+- WSJ's politics/economy "social" feeds (`socialpoliticsfeed`) carry a narrative blurb in the `<title>` field rather than the article's actual web headline for some items. Where no clean duplicate headline existed elsewhere in the WSJ feed set (the #3 WSJ item below), a clean headline was reconstructed from the article's own URL slug rather than using the narrative blurb verbatim.
+- One NYT World candidate ("Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote") carried a fresh `pubDate` of Dec. 19 but a URL slug dated Dec. 17, a two-day gap too large to attribute to the routine UTC/Eastern-time offset seen elsewhere in NYT feeds. Unable to confirm the story was newly published rather than merely re-surfaced, it was excluded rather than risk including a stale item.
+- All other feeds (WSJ's remaining sections, NYT, NBC) were fetched successfully and link directly to canonical article URLs on their own domains.
+
+**Selection rationale:** Candidates were judged by whether they would still matter, or help explain something that matters, 30 days out — not by traffic or novelty. Selections skewed toward concrete institutional and legal developments: courts checking the executive branch (the blue-state grants ruling, the Guantanamo detention ruling, the Supreme Court–DOJ memo fight), continuing fallout from the Nvidia chip-export scandal (new Commerce blacklist additions, Nvidia's new disclosures on Jensen Huang's reinstatement), and consequential policy moves with lasting effects (the first long-term farm bill in a decade, the Somali refugee deportation determination, the DEA's marijuana-rescheduling rejection, Trump's stated intent to decide Lisa Cook's fate at the Fed). Also selected: the widespread corporate cyberattack wave and a related health-exchange data breach, a major DOJ-financial-crime settlement (Cash App/Block), and the Jack Smith memoir dispute as a press-freedom and DOJ-independence question. Deprioritized across all feeds: routine earnings and market-talk roundups, lifestyle/shopping/wellness content, movie and TV reviews and awards coverage, and ongoing crime-of-the-day coverage — including Luigi Mangione's sentencing, which despite heavy coverage across every outlet was judged to add closure to an already-known story rather than a new durable development.
+
+**Strongest excluded candidates:**
+- **WSJ:** "France's Government Survives No-Confidence Votes, Clearing Path for Budget" — a genuine governance story, but judged narrower in durable consequence than the five selected, which each involve a concrete new U.S. institutional or regulatory action.
+- **NYT:** "Fed Vote on Bank Rules Shows Trump's Influence" — a real data point in the Fed-independence story, but less consequential than the direct institutional conflicts (Supreme Court vs. DOJ, a federal judge reinstating grants) already selected on that same theme.
+- **NBC:** "Luigi Mangione sentenced to more than 35 years in killing of UnitedHealthcare CEO" — a major case conclusion covered by every outlet, but excluded here as crime-of-the-day coverage that closes a known story rather than introducing a new durable fact.
+- **AP:** "Japan adopts security strategy to boost the country's defense capability and weapons industry" — a real geopolitical shift, but judged to have less immediate U.S. consequence than the five selected, which each involve a direct U.S. legal, legislative, or security action.
+
+**Redundancy check:** No single outlet's five selections contained three or more items describing the same underlying development. The Nvidia/chip-export scandal appears in two outlets (WSJ's Commerce blacklist item and NBC's Jensen Huang item) as a continuing story with new facts each day, not within-outlet padding. Guantanamo Bay appears in both WSJ (Marines deployed as a military threat toward Cuba) and AP (a federal judge barring its use to hold immigration detainees) — two genuinely distinct developments sharing only a location. The blue-state grants ruling and the Somali-refugee deportation determination were each independently selected by two outlets (NYT/NBC and NYT/AP, respectively), reflecting real cross-outlet convergence on stories judged broadly significant rather than redundancy within any one outlet's list.
